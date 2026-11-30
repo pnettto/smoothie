@@ -23,16 +23,9 @@
         <a class="wordmark" href="./" aria-label="Smoothie home"><span
             class="mark"
             aria-hidden="true"
-          >s</span>smoothie<span class="dot">.</span></a><span
-          class="local"
-        ><span aria-hidden="true">●</span> Processed locally</span>
+          >s</span>smoothie<span class="dot">.</span></a>
       </header>
       <main>
-        <section class="intro">
-          <p class="eyebrow">IMAGE → GRADIENT</p>
-          <h1>Image to gradient.</h1>
-          <p class="lede">Create a smooth 4K background from an image.</p>
-        </section>
         <section class="studio" aria-label="Background studio">
           <div class="preview-wrap" id="dropzone">
             <div class="ambient" aria-hidden="true"></div>
@@ -47,8 +40,7 @@
                 class="upload-icon"
                 aria-hidden="true"
               >↗</span><strong>Select an image</strong><span>Drop it here, or
-                browse your files</span><small>JPG, PNG, WebP & more · up to 50
-                MB</small></label>
+                browse your files</span></label>
             <input
               type="file"
               id="file"
@@ -113,22 +105,12 @@
             </div>
           </div>
         </section>
-        <div class="under">
-          <p id="status" role="status" aria-live="polite">
-            Images are processed locally. Nothing is uploaded.
-          </p><span>3840 × 2160 · lossless PNG</span>
-        </div>
+        <p id="status" class="status" role="status" aria-live="polite" hidden>
+        </p>
         <noscript><p>
             Enable JavaScript to blend images locally in your browser.
           </p></noscript>
       </main>
-      <footer>
-        <span>Smoothie · image backgrounds</span><a
-          href="https://github.com/pnettto/smoothie"
-          target="_blank"
-          rel="noopener noreferrer"
-        >Open source ↗</a>
-      </footer>
     </div>
   </body>
 </html>

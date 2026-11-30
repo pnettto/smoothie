@@ -59,6 +59,15 @@ const server = http.createServer(async (req, res) => {
       fullPage: true,
     });
     assert.equal(await page.locator("#download").isDisabled(), true);
+    assert.equal(
+      (await page.locator("header").innerText()).replace(/\s/g, ""),
+      "ssmoothie.",
+    );
+    assert.equal(
+      await page.locator(".intro, footer, .local, .upload small").count(),
+      0,
+    );
+    assert.equal(await page.locator("#status").isVisible(), false);
     // Unit tests run in the same browser environment as the app.
     await page.evaluate(async () => {
       const { gaussianBlur, render } = await import("./processor.js");

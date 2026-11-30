@@ -7,6 +7,7 @@ const supported = typeof Worker !== "undefined" &&
   typeof createImageBitmap !== "undefined";
 function message(text, error = false) {
   status.textContent = text;
+  status.hidden = !error;
   status.classList.toggle("error", error);
 }
 function setBusy(busy) {
